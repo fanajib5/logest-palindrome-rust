@@ -1,5 +1,5 @@
 [package]
-name = "logest-palindrome"
+name = "longest-palindrome"
 version = "0.1.0"
 edition = "2024"
 
